@@ -108,28 +108,3 @@ In this synthetic dataset, each advertising channel is paired with only one regi
 Dataset and starter SQL queries are included. Complete the Excel/Power BI dashboard and add screenshots plus your own evidence-based insights before presenting this as a finished project.
 
 **Transparency:** This is a learning project using synthetic data, not professional client work.
-
-## Key Business Insights
-
-> **Dataset note:** The dataset is synthetic and created for portfolio practice. These findings demonstrate the analysis workflow and do not represent real company performance.
-
-### Overall performance
-- The dataset contains **120 daily records** covering **1 January to 30 April 2026**.
-- Total advertising spend was **₹6,36,540**, generating **₹52,85,509** in recorded revenue and **2,792 conversions**.
-- Overall ROAS was **8.30x**. This means the dataset records ₹8.30 in revenue for every ₹1 of advertising spend.
-- Overall click-through rate (CTR) was **2.48%**, and conversion rate (conversions ÷ clicks) was **3.06%**.
-
-### Channel comparison
-- **LinkedIn Ads** had the highest ROAS at **10.21x** among the four channels.
-- **YouTube Ads** had the lowest ROAS at **6.48x**. In a real campaign, this channel would merit a closer review of targeting, creative, and conversion quality before changing its budget.
-
-### Campaign comparison
-- **Brand Awareness** recorded the highest ROAS at **11.84x**.
-- **Lead Generation** recorded the lowest ROAS at **6.55x**. This is a useful starting point for investigating campaign-level differences.
-
-### Suggested business actions
-1. Review the strongest channel and campaign to understand which audience, offer, and creative factors may be contributing to their results.
-2. Investigate the weakest ROAS segments before reallocating budget; compare conversion volume and cost per conversion as well as ROAS.
-3. Monitor CTR and conversion rate together. A high CTR does not necessarily mean that clicks are converting efficiently.
-
-*ROAS = revenue ÷ advertising spend. CTR = clicks ÷ impressions. Conversion rate = conversions ÷ clicks. These are descriptive findings from synthetic data, not causal conclusions.*
