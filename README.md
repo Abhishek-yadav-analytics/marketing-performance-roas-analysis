@@ -49,6 +49,61 @@ KPI cards for spend, revenue, ROAS, conversions and CPA; daily spend/revenue tre
 - `sql/` — analysis queries
 - `README.md` — project documentation
 
+## Key findings (calculated from the synthetic dataset)
+
+The following results were calculated by aggregating the 120 records and then calculating ratios from the totals.
+
+### Overall KPIs
+
+| Metric | Result |
+|---|---:|
+| Ad spend | ₹6,36,540 |
+| Revenue | ₹52,85,509 |
+| Conversions | 2,792 |
+| ROAS | 8.30x |
+| CTR | 2.48% |
+| Conversion rate | 3.06% |
+| Cost per acquisition (CPA) | ₹227.99 |
+
+### Channel comparison
+
+| Channel | Revenue | ROAS | CPA |
+|---|---:|---:|---:|
+| LinkedIn Ads | ₹16,36,092 | 10.21x | ₹187.15 |
+| Meta Ads | ₹14,35,982 | 9.30x | ₹198.55 |
+| Google Ads | ₹11,84,316 | 7.26x | ₹256.11 |
+| YouTube Ads | ₹10,29,119 | 6.48x | ₹304.66 |
+
+**Finding 1 — LinkedIn Ads led channel ROAS.** LinkedIn Ads generated the highest revenue (₹16,36,092) and the highest ROAS (10.21x) among the four channels.
+
+**Finding 2 — YouTube Ads had the lowest channel ROAS.** YouTube Ads recorded 6.48x ROAS and the highest CPA (₹304.66), making it a useful area for further investigation in this practice dataset.
+
+### Campaign comparison
+
+| Campaign | Revenue | ROAS |
+|---|---:|---:|
+| Brand Awareness | ₹14,42,021 | 11.84x |
+| Retargeting | ₹9,84,298 | 8.29x |
+| Product Launch | ₹11,21,826 | 8.05x |
+| Seasonal Offer | ₹9,33,165 | 6.96x |
+| Lead Generation | ₹8,04,199 | 6.55x |
+
+**Finding 3 — Brand Awareness had the highest campaign ROAS.** It generated 11.84x ROAS, while Lead Generation had the lowest at 6.55x.
+
+**Finding 4 — Overall campaign return was 8.30x.** Across all 120 records, ₹6,36,540 in ad spend was associated with ₹52,85,509 in revenue and 2,792 conversions.
+
+### Recommendations for further investigation
+
+- Review YouTube Ads' creative, targeting and placement performance before making budget changes.
+- Investigate what contributed to Brand Awareness's higher ROAS and test whether those approaches work in other campaigns.
+- Examine Lead Generation's cost and conversion quality to identify possible improvements.
+- Validate these patterns with real campaign data before making business or budget decisions.
+
+### Data limitation
+
+In this synthetic dataset, each advertising channel is paired with only one region (Google Ads–North, Meta Ads–South, LinkedIn Ads–East and YouTube Ads–West). Therefore, channel and region effects cannot be separated. Regional comparisons should not be interpreted as independent evidence of regional performance.
+
+
 ## Project status
 Dataset and starter SQL queries are included. Complete the Excel/Power BI dashboard and add screenshots plus your own evidence-based insights before presenting this as a finished project.
 
