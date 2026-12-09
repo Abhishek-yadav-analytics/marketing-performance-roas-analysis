@@ -104,7 +104,12 @@ The following results were calculated by aggregating the 120 records and then ca
 In this synthetic dataset, each advertising channel is paired with only one region (Google Ads–North, Meta Ads–South, LinkedIn Ads–East and YouTube Ads–West). Therefore, channel and region effects cannot be separated. Regional comparisons should not be interpreted as independent evidence of regional performance.
 
 
-## Project status
-Dataset and starter SQL queries are included. Complete the Excel/Power BI dashboard and add screenshots plus your own evidence-based insights before presenting this as a finished project.
+## Dashboard deliverables
+- Excel dashboard: completed and included in the repository.
+- SQL analysis: five PostgreSQL analysis queries are included in `sql/analysis_queries.sql` and the full-data execution script is in `sql/run_full_analysis.sql`.
+- Dashboard visual preview: [`dashboard/marketing_dashboard_preview.svg`](dashboard/marketing_dashboard_preview.svg) — a static dashboard design generated from the 120-row synthetic dataset.
+- Power BI measures: [`powerbi/marketing_dashboard_measures.dax`](powerbi/marketing_dashboard_measures.dax) — DAX measures and suggested visuals for recreating the dashboard in Power BI Desktop.
+
+**Power BI status:** The static preview and DAX measures are prepared, but a native `.pbix` report has not been created or tested in Power BI Desktop. The SVG is a portfolio preview, not a screenshot of Power BI.
 
 **Transparency:** This is a learning project using synthetic data, not professional client work.
