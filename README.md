@@ -137,12 +137,9 @@ The Excel dashboard and SQL analysis are the completed, executable project deliv
 ## Additional portfolio project
 
 ### Project 2 — E-commerce Sales Analysis
-A separate project folder with a 500-row synthetic retail dataset, PostgreSQL analysis queries, a reproducible Python/pandas analysis script, headline KPIs and Power BI dashboard plan.
+A separate GitHub repository with a 500-record synthetic retail dataset, PostgreSQL analysis queries, a reproducible Python/pandas analysis script, headline KPIs and a Power BI dashboard build guide.
 
-- [Project 2 overview](ecommerce-sales-analysis/README.md)
-- [Dataset — 500 records](ecommerce-sales-analysis/data/orders.csv)
-- [PostgreSQL queries](ecommerce-sales-analysis/sql/analysis_queries.sql)
-- [Python analysis](ecommerce-sales-analysis/python/analysis.py)
+- [Open Project 2 GitHub repository](https://github.com/Abhishek-yadav-analytics/ecommerce-sales-analysis)
 
 All Project 2 data is synthetic and intended for learning and portfolio demonstration.
 
