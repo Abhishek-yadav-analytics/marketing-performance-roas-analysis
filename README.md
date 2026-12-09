@@ -104,12 +104,32 @@ The following results were calculated by aggregating the 120 records and then ca
 In this synthetic dataset, each advertising channel is paired with only one region (Google Ads–North, Meta Ads–South, LinkedIn Ads–East and YouTube Ads–West). Therefore, channel and region effects cannot be separated. Regional comparisons should not be interpreted as independent evidence of regional performance.
 
 
-## Dashboard deliverables
-- Excel dashboard: completed and included in the repository.
-- SQL analysis: five PostgreSQL analysis queries are included in `sql/analysis_queries.sql` and the full-data execution script is in `sql/run_full_analysis.sql`.
-- Dashboard visual preview: [`dashboard/marketing_dashboard_preview.svg`](dashboard/marketing_dashboard_preview.svg) — a static dashboard design generated from the 120-row synthetic dataset.
-- Power BI measures: [`powerbi/marketing_dashboard_measures.dax`](powerbi/marketing_dashboard_measures.dax) — DAX measures and suggested visuals for recreating the dashboard in Power BI Desktop.
+## Project deliverables
 
-**Power BI status:** The static preview and DAX measures are prepared, but a native `.pbix` report has not been created or tested in Power BI Desktop. The SVG is a portfolio preview, not a screenshot of Power BI.
+| Deliverable | File |
+|---|---|
+| Excel dashboard with KPI summary and charts | [Marketing_Performance_ROAS_Analysis.xlsx](Marketing_Performance_ROAS_Analysis.xlsx) |
+| Source dataset (120 records) | [marketing_campaign_performance.csv](data/marketing_campaign_performance.csv) |
+| PostgreSQL analysis queries | [analysis_queries.sql](sql/analysis_queries.sql) |
+| Full PostgreSQL script with dataset inserts | [run_full_analysis.sql](sql/run_full_analysis.sql) |
+| MySQL-compatible execution script | [run_full_analysis_mysql.sql](sql/run_full_analysis_mysql.sql) |
+| Dashboard visual preview | [marketing_dashboard_preview.svg](dashboard/marketing_dashboard_preview.svg) |
+| Power BI DAX measures and visual plan | [marketing_dashboard_measures.dax](powerbi/marketing_dashboard_measures.dax) |
+
+### Dashboard preview
+
+![Marketing Performance dashboard preview](dashboard/marketing_dashboard_preview.svg)
+
+The Excel dashboard and SQL analysis are the completed, executable project deliverables. The SVG is a static visual preview prepared from the same dataset, and the DAX file provides measures for recreating the report in Power BI.
+
+**Power BI limitation:** A native Power BI `.pbix` file and an authentic Power BI Desktop screenshot are not included. They require opening and saving the report in Power BI Desktop. Do not describe this repository as containing a completed Power BI report.
+
+## How to reproduce the analysis
+
+1. Download the CSV dataset from `data/`.
+2. Import it into a PostgreSQL table named `marketing_campaign_performance` with matching column names and types.
+3. Run `sql/analysis_queries.sql` to calculate the overall KPIs and compare channel, campaign, month and region performance.
+4. Open the Excel workbook to review the dashboard, raw data and KPI summary.
+5. Use the DAX measures in `powerbi/` if recreating the report in Power BI Desktop.
 
 **Transparency:** This is a learning project using synthetic data, not professional client work.
