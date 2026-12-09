@@ -45,8 +45,11 @@ For aggregate KPIs, calculate ratios from summed numerators and denominators rat
 KPI cards for spend, revenue, ROAS, conversions and CPA; daily spend/revenue trend; ROAS by channel; revenue by campaign; campaign performance table; slicers for date, channel, campaign and region.
 
 ## Repository structure
-- `data/` — synthetic source dataset
-- `sql/` — analysis queries
+- `data/` — synthetic marketing campaign dataset
+- `sql/` — PostgreSQL and MySQL analysis scripts
+- `powerbi/` — DAX measures and Power BI completion notes
+- `dashboard/` — static dashboard preview
+- `Marketing_Performance_ROAS_Analysis.xlsx` — Excel dashboard workbook
 - `README.md` — project documentation
 
 ## Key findings (calculated from the synthetic dataset)
