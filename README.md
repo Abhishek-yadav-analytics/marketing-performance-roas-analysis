@@ -133,3 +133,18 @@ The Excel dashboard and SQL analysis are the completed, executable project deliv
 5. Use the DAX measures in `powerbi/` if recreating the report in Power BI Desktop.
 
 **Transparency:** This is a learning project using synthetic data, not professional client work.
+
+## Additional portfolio project
+
+### Project 2 — E-commerce Sales Analysis
+A separate project folder with a 500-row synthetic retail dataset, PostgreSQL analysis queries, a reproducible Python/pandas analysis script, headline KPIs and Power BI dashboard plan.
+
+- [Project 2 overview](ecommerce-sales-analysis/README.md)
+- [Dataset — 500 records](ecommerce-sales-analysis/data/orders.csv)
+- [PostgreSQL queries](ecommerce-sales-analysis/sql/analysis_queries.sql)
+- [Python analysis](ecommerce-sales-analysis/python/analysis.py)
+
+All Project 2 data is synthetic and intended for learning and portfolio demonstration.
+
+## Project 1 Power BI status
+The Excel and SQL deliverables remain available. DAX measures and a static dashboard preview are prepared, but a native Power BI `.pbix` report still requires Power BI Desktop. See [Project 1 completion status](powerbi/PROJECT_1_POWER_BI_COMPLETION_STATUS.md).
