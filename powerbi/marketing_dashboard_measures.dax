@@ -1,0 +1,19 @@
+// Power BI DAX measures for CampaignData table
+Total Impressions = SUM(CampaignData[Impressions])
+Total Clicks = SUM(CampaignData[Clicks])
+Total Spend INR = SUM(CampaignData[Ad_Spend_INR])
+Total Conversions = SUM(CampaignData[Conversions])
+Total Revenue INR = SUM(CampaignData[Revenue_INR])
+CTR % = DIVIDE([Total Clicks], [Total Impressions], 0)
+CPC INR = DIVIDE([Total Spend INR], [Total Clicks], 0)
+Conversion Rate % = DIVIDE([Total Conversions], [Total Clicks], 0)
+CPA INR = DIVIDE([Total Spend INR], [Total Conversions], 0)
+ROAS = DIVIDE([Total Revenue INR], [Total Spend INR], 0)
+
+// Suggested visuals:
+// 1. KPI cards: Total Spend INR, Total Revenue INR, ROAS, Total Conversions, CPA INR
+// 2. Clustered bar: Channel on Axis, Total Revenue INR as Values
+// 3. Column chart: Month on Axis, Total Revenue INR as Values
+// 4. Bar chart: Campaign on Axis, Total Revenue INR as Values
+// 5. Slicers: Date, Channel, Campaign, Region
+// Format CTR % and Conversion Rate % as Percentage; ROAS as decimal with 2 places.
